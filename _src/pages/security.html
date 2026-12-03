@@ -1,6 +1,6 @@
 title: Security and data handling
 description: What MVP for Jira stores, where it lives, who can see it, and how to report a security issue.
-lede: What the app stores, where it lives, who can see it, and how long it is kept. Last updated November 2026.
+lede: What the app stores, where it lives, who can see it, and how long it is kept. Last updated December 2026.
 
 <h2 id="architecture">How the app runs</h2>
 <p>MVP for Jira is built on <strong>Atlassian Forge</strong>. Its code and data are hosted by Atlassian, inside Atlassian’s cloud. Catoira Consulting Inc runs no servers for the app, and the app makes no calls to anything outside Atlassian: no external services, analytics or trackers.</p>
@@ -35,6 +35,7 @@ lede: What the app stores, where it lives, who can see it, and how long it is ke
     <tr><td><code>read:jira-work</code></td><td>Read issues, statuses, fields, releases and permissions to draw the map</td></tr>
     <tr><td><code>write:jira-work</code></td><td>Update story points and fix versions when a person does so on the map</td></tr>
     <tr><td><code>storage:app</code></td><td>Keep MVPs, card positions and settings in Forge hosted storage</td></tr>
+    <tr><td><code>report:personal-data</code></td><td>Report the stored account ids to Atlassian each week, so closed accounts are removed</td></tr>
   </tbody>
 </table>
 
@@ -55,12 +56,15 @@ lede: What the app stores, where it lives, who can see it, and how long it is ke
 <h2 id="dpa">Data processing terms</h2>
 <p>Our <a href="dpa.html">Data Processing Addendum</a> covers our role as a processor, our subprocessor (Atlassian), security incidents and international transfers. It is part of our <a href="terms.html">end user agreement</a>.</p>
 
-<h2 id="practices">Our practices</h2>
+<h2 id="practices">Our security practices</h2>
+<p>Catoira Consulting Inc follows a written information security policy, reviewed every year. In summary:</p>
 <ul>
-  <li>Code changes are reviewed and run through automated tests, including checks that every action verifies permissions and validates its input.</li>
-  <li>Dependencies are installed from a lockfile and audited before each release.</li>
-  <li>The app follows the principle of least privilege: it requests only the permissions listed above.</li>
-  <li>We follow Atlassian’s Security Bug Fix Policy for Marketplace apps.</li>
+  <li><strong>Accounts and devices:</strong> two-step verification on every account that can reach the app, its code or support email; unique passwords in a password manager; development only on an encrypted, automatically updated computer. No customer data is ever copied off Atlassian.</li>
+  <li><strong>Changes:</strong> every change goes through a pull request with automated checks (tests, including checks that every action verifies permissions and validates its input, type checks and linting) and is tried on a development site before it reaches customers.</li>
+  <li><strong>Dependencies:</strong> scanned for known vulnerabilities on every change and every week; a known high or critical vulnerability blocks the build.</li>
+  <li><strong>Least privilege:</strong> the app requests only the permissions listed above. Access to the code and the app’s settings is reviewed every quarter.</li>
+  <li><strong>Vulnerabilities:</strong> fixed within Atlassian’s Security Bug Fix Policy for Marketplace apps (critical issues within 10 days), and customers are told about critical ones.</li>
+  <li><strong>Incidents:</strong> if a security incident affects the app or your data, we contain it, report it to Atlassian within 24 hours, and tell affected customers, ideally within 72 hours, with updates until it is resolved. The plan is exercised once a year.</li>
 </ul>
 
 <h2 id="report">Report a security issue</h2>
