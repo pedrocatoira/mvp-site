@@ -154,3 +154,25 @@ h3 { font-size: 20px; line-height: 1.25; font-weight: 700; margin: 0 0 6px; }
   section.band { padding: 56px 0; }
   .site-nav { margin-left: 0; width: 100%; }
 }
+
+/* Landing page (Dec 2026 rebuild) — new classes only */
+.hero .eyebrow { margin: 0 0 -24px; font-size: 14px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--yellow); }
+.hero h1 span { display: block; color: var(--yellow); }
+.kicker { font-weight: 700; font-size: 19px; margin: 0 0 16px; }
+.questions { list-style: none; margin: 0 0 48px; padding: 0; display: grid; gap: 10px; max-width: 760px; }
+.questions li { background: var(--paper); border-left: 3px solid var(--blue); border-radius: 0 var(--radius-s) var(--radius-s) 0; padding: 14px 18px; font-weight: 600; }
+.statement { font-size: clamp(22px, 2.4vw, 28px); line-height: 1.25; font-weight: 800; font-stretch: 112%; max-width: 34ch; margin: 0 0 14px; }
+.body-text { font-size: 18px; color: var(--ink-2); max-width: 62ch; margin: 0 0 14px; }
+.nots { list-style: none; margin: 28px 0 28px; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.nots li { background: var(--white); border: 1px solid var(--rule); border-radius: 999px; padding: 6px 16px 6px 12px; font-size: 15px; font-weight: 600; }
+.nots li::before { content: "×"; color: var(--blue); font-weight: 800; margin-right: 8px; }
+.audience { list-style: none; margin: 32px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 32px; }
+.audience li { border-top: 3px solid var(--blue); padding-top: 16px; }
+.audience p { margin: 0; color: var(--ink-2); }
+.split { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px 56px; align-items: start; }
+.cta-band { background: var(--blue); color: var(--white); padding: 88px 0; }
+.cta-band h2 { color: var(--white); max-width: 22ch; font-size: clamp(30px, 4vw, 48px); }
+.cta-band .lede { font-size: 20px; line-height: 1.5; color: #E3EAFF; max-width: 52ch; margin: 0 0 28px; }
+.cta-band .actions { display: flex; gap: 12px; flex-wrap: wrap; }
+.cta-band .fine { font-size: 14px; color: #C9D6FF; margin: 14px 0 0; }
+@media (max-width: 600px) { .cta-band { padding: 64px 0; } }

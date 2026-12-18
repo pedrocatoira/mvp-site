@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MVP for Jira: story maps for your first release</title>
-<meta name="description" content="A story map in its own Jira tab. Lay out your user journey, cut MVP, v1 and v2 from the issues you already have, and watch every card follow its live Jira status.">
+<title>MVP for Jira: stop building everything, start delivering what matters</title>
+<meta name="description" content="Transform your Jira backlog into a clear product release strategy. Define your Minimum Viable Product, align your team and focus on delivering value sooner.">
 <link rel="icon" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="stylesheet" href="assets/site.css">
@@ -28,13 +28,15 @@
 <main id="main">
   <section class="hero" aria-labelledby="hero-title">
     <div class="wrap">
-      <h1 id="hero-title">Cut your MVP from the Jira issues you already have.</h1>
-      <p class="lede">A story map in its own Jira tab. Your user journey runs across the top, MVP, v1 and v2 run down the side, and every card shows its live Jira status.</p>
+      <p class="eyebrow">MVP for Jira</p>
+      <h1 id="hero-title">Stop building everything. <span>Start delivering what matters.</span></h1>
+      <p class="lede">Transform your Jira backlog into a clear product release strategy. Define your Minimum Viable Product, align your team and focus on delivering value sooner.</p>
       <div class="actions">
-        <a class="btn btn-primary" href="https://marketplace.atlassian.com/search?query=MVP%20for%20Jira">Start a 30-day free trial</a>
+        <!-- MARKETPLACE_URL: replace with the listing URL once it exists -->
+        <a class="btn btn-primary" href="https://marketplace.atlassian.com/search?query=MVP%20for%20Jira">Get started for free</a>
         <a class="btn btn-ghost" href="docs.html">Read the docs</a>
       </div>
-      <p class="fine">Free for teams of up to 10 users. Jira Cloud only.</p>
+      <p class="fine">Free for up to 10 users · 30-day free trial · Built for Jira Cloud</p>
 
       <div class="map" role="img" aria-label="Example story map: steps Browse, Cart, Payment and Confirmation across the top; lanes MVP, v1 and v2 down the side, with issue cards coloured by status.">
         <div class="map-scroll">
@@ -68,34 +70,77 @@
     </div>
   </section>
 
+  <section class="band" aria-labelledby="problem-title">
+    <div class="wrap">
+      <h2 id="problem-title">When everything is a priority, what really matters?</h2>
+      <p class="intro">As a Product Manager or Product Owner, you’re constantly balancing customer needs, stakeholder expectations, technical constraints and business objectives.</p>
+      <p class="kicker">But how confidently can you answer these questions?</p>
+      <ul class="questions">
+        <li>What is the minimum functionality we need to deliver value to our customers?</li>
+        <li>What truly belongs in our MVP?</li>
+        <li>Which features could wait until a future release?</li>
+        <li>Does everyone on the team share the same understanding of our release goals?</li>
+        <li>Are we focusing on our MVP or getting distracted by future functionality?</li>
+      </ul>
+      <p class="statement">A backlog full of prioritized issues isn’t necessarily a clear product release strategy.</p>
+      <p class="body-text">Without a shared view of what needs to be delivered and why, teams risk expanding scope, delaying releases and missing opportunities to learn from real customers.</p>
+    </div>
+  </section>
+
+  <section class="band alt" aria-labelledby="solution-title">
+    <div class="wrap">
+      <h2 id="solution-title">From product vision to actionable release plans.</h2>
+      <p class="intro">Introducing MVP for Jira — a visual product planning tool that connects your product strategy with your team’s day-to-day delivery.</p>
+      <p class="body-text">Organize your existing Jira issues around the user journey, define the scope of your Minimum Viable Product and progressively plan future releases.</p>
+      <p class="body-text">Create a shared understanding of what you’re building, what you’re delivering first and what can wait.</p>
+      <ul class="nots" aria-label="What you don’t need">
+        <li>No disconnected spreadsheets.</li>
+        <li>No duplicate work items.</li>
+        <li>No separate planning platform.</li>
+      </ul>
+      <p class="statement">Just your product strategy, directly connected to your Jira backlog.</p>
+    </div>
+  </section>
+
   <section class="band" aria-labelledby="how-title">
     <div class="wrap">
-      <h2 id="how-title">From backlog to first release in four steps</h2>
-      <p class="intro">No new tool to learn and no copies of your issues. The map is a view of Jira, so it stays true.</p>
+      <h2 id="how-title">How it works</h2>
       <ol class="steps">
-        <li><h3>Create an MVP</h3><p>Give it a name. You start with five steps and three lanes: MVP, v1 and v2. Rename anything by clicking it.</p></li>
-        <li><h3>Add issues</h3><p>Find them with JQL, from an epic, or by key and text. Tick the ones you want; they wait in the Unplaced tray.</p></li>
-        <li><h3>Arrange the map</h3><p>Drag each card to its step and lane. Link lanes to Jira releases so fix versions follow the cards.</p></li>
-        <li><h3>Track it live</h3><p>Cards change colour as work moves. Lane totals and the early-start warning keep the cut honest.</p></li>
+        <li><h3>Map your user journey</h3><p>Organize your backlog around the activities and experiences that matter to your customers.</p></li>
+        <li><h3>Define your MVP</h3><p>Identify the essential stories that collectively deliver a meaningful first product experience.</p></li>
+        <li><h3>Plan future releases</h3><p>Organize additional functionality into subsequent versions and connect them to Jira releases.</p></li>
+        <li><h3>Track your delivery</h3><p>Monitor progress, visualize outstanding work and maintain alignment between your product plan and actual delivery.</p></li>
       </ol>
     </div>
   </section>
 
   <section class="band alt" aria-labelledby="features-title">
     <div class="wrap">
-      <h2 id="features-title">Built for the conversation about what ships first</h2>
+      <h2 id="features-title">Better product decisions. More focused delivery.</h2>
       <dl class="features">
-        <div><dt>Live from Jira</dt><dd>Status, story points, flags, epics and assignees update on every open map within seconds. Nobody refreshes, nobody copies.</dd></div>
-        <div><dt>Releases that follow the map</dt><dd>Link a lane to an unreleased version. Move a card into it and the issue’s fix version follows, without touching any other versions.</dd></div>
-        <div><dt>Early-start warning</dt><dd>If work starts in v1 while the MVP lane still has open issues, the lane turns orange and the map tells you how many.</dd></div>
-        <div><dt>Totals at the end of every lane</dt><dd>Issues and story points per status, plus percent done, so you can see whether a lane fits the release.</dd></div>
-        <div><dt>Edit in place</dt><dd>Rename steps and lanes where they are. Drag cards, steps and lanes. Story points edit right on the card.</dd></div>
-        <div><dt>Respects Jira permissions</dt><dd>People only see issues Jira lets them see, and changes to issues are made as them, under their own permissions.</dd></div>
+        <div><dt>Deliver value sooner</dt><dd>Identify the functionality that matters most and avoid delaying your first release with unnecessary features.</dd></div>
+        <div><dt>Make scope visible</dt><dd>See how individual stories contribute to the complete product experience. Make informed trade-offs with your team and stakeholders.</dd></div>
+        <div><dt>Protect your MVP</dt><dd>Identify when your team starts working on future releases while essential MVP functionality remains unfinished.</dd></div>
+        <div><dt>Connect planning with execution</dt><dd>Link your visual product plan to Jira releases, keeping release assignments aligned as your plan evolves.</dd></div>
+        <div><dt>Know where you stand</dt><dd>Visualize live issue statuses, story points, remaining work and release progress without maintaining separate reports.</dd></div>
+        <div><dt>Keep everything inside Jira</dt><dd>Work with your existing issues and workflows. No duplicate backlogs or additional platforms to synchronize.</dd></div>
       </dl>
     </div>
   </section>
 
-  <section class="band" id="pricing" aria-labelledby="pricing-title">
+  <section class="band" aria-labelledby="who-title">
+    <div class="wrap">
+      <h2 id="who-title">Who is it for?</h2>
+      <ul class="audience">
+        <li><h3>Product Managers</h3><p>Translate product strategy into incremental releases and communicate scope decisions.</p></li>
+        <li><h3>Product Owners</h3><p>Maintain a focused backlog aligned with product and release goals.</p></li>
+        <li><h3>Agile Coaches</h3><p>Facilitate story mapping, MVP definition and collaborative release planning.</p></li>
+        <li><h3>Development Teams</h3><p>Understand how individual work contributes to the overall product experience.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band alt" id="pricing" aria-labelledby="pricing-title">
     <div class="wrap">
       <h2 id="pricing-title">Pricing</h2>
       <p class="intro">Per user per month, billed by Atlassian through the Marketplace. Every plan includes every feature and a 30-day free trial.</p>
@@ -114,15 +159,26 @@
     </div>
   </section>
 
-  <section class="band alt" aria-labelledby="trust-title">
-    <div class="wrap">
-      <h2 id="trust-title">Your Jira data stays in Jira</h2>
-      <div class="trust">
-        <div><h3>Runs on Atlassian</h3><p>Built on Atlassian Forge. We run no servers and the app sends nothing outside Atlassian.</p></div>
-        <div><h3>Stores ids, not content</h3><p>The app keeps your map layout and settings. Issue summaries, descriptions and people’s details are read from Jira when shown, never stored.</p></div>
-        <div><h3>Data residency</h3><p>App data lives in Atlassian’s Forge hosted storage, which follows your site’s data residency location.</p></div>
+  <section class="band" aria-labelledby="trust-title">
+    <div class="wrap split">
+      <h2 id="trust-title">Your product plans belong where your teams work.</h2>
+      <div>
+        <p class="body-text">MVP for Jira is built on Atlassian Forge and runs on Atlassian infrastructure.</p>
+        <p class="body-text">It integrates with your existing Jira issues, respects your Jira permissions and keeps your data within the Atlassian ecosystem.</p>
+        <p class="body-text"><strong>Focus on building great products, not managing another platform.</strong></p>
+        <p><a href="security.html">Read how the app handles data</a></p>
       </div>
-      <p style="margin-top: 32px"><a href="security.html">Read how the app handles data</a></p>
+    </div>
+  </section>
+
+  <section class="cta-band" aria-labelledby="cta-title">
+    <div class="wrap">
+      <h2 id="cta-title">Your next release doesn’t need more features. It needs more focus.</h2>
+      <p class="lede">Bring clarity to your product backlog, align your team and start delivering what truly matters.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://marketplace.atlassian.com/search?query=MVP%20for%20Jira">Try MVP for Jira for free</a>
+      </div>
+      <p class="fine">Available on the Atlassian Marketplace</p>
     </div>
   </section>
 </main>
