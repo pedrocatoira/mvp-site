@@ -176,3 +176,20 @@ h3 { font-size: 20px; line-height: 1.25; font-weight: 700; margin: 0 0 6px; }
 .cta-band .actions { display: flex; gap: 12px; flex-wrap: wrap; }
 .cta-band .fine { font-size: 14px; color: #C9D6FF; margin: 14px 0 0; }
 @media (max-width: 600px) { .cta-band { padding: 64px 0; } }
+
+/* Landing page: wider measure so headings and copy use the full width (home only) */
+.home .hero h1 { max-width: none; font-size: clamp(34px, 4.7vw, 56px); line-height: 1.05; }
+.home .hero h1 span { display: block; }
+.home .hero h1 span.l1 { color: inherit; }
+.home .hero p.lede { max-width: 72ch; }
+.home h2 { max-width: 34ch; }
+.home .intro { max-width: 78ch; }
+.home .body-text { max-width: 80ch; }
+.home .statement { max-width: 52ch; }
+.home .questions { max-width: none; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); }
+.home .cta-band h2 { max-width: 30ch; }
+.home .cta-band .lede { max-width: 72ch; }
+@media (max-width: 600px) { .home .questions { grid-template-columns: 1fr; } }
+.home h2, .home .statement { text-wrap: balance; }
+.home h2 { max-width: none; }
+.home .statement { max-width: none; }
