@@ -190,6 +190,7 @@ h3 { font-size: 20px; line-height: 1.25; font-weight: 700; margin: 0 0 6px; }
 .home .cta-band h2 { max-width: 30ch; }
 .home .cta-band .lede { max-width: 72ch; }
 @media (max-width: 600px) { .home .questions { grid-template-columns: 1fr; } }
-.home h2, .home .statement { text-wrap: balance; }
-.home h2 { max-width: none; }
-.home .statement { max-width: none; }
+.home h2, .home .statement, .home .cta-band h2 { max-width: none; }
+.home .intro, .home .body-text, .home .cta-band .lede, .home .note { max-width: none; }
+@media (max-width: 900px) { .home h2 br, .home .statement br { display: none; } }
+.home .cta-band h2 { font-size: clamp(28px, 3.3vw, 38px); }
